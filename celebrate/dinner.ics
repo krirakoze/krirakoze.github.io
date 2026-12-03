@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Christa Irakoze//Graduation Dinner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:christa-graduation-dinner-20261216@invitation
+DTSTAMP:20261203T210000Z
+DTSTART:20261217T004500Z
+SUMMARY:Christa’s Graduation Dinner
+LOCATION:Rita’s Cantina & Bar\, JW Marriott Scottsdale Camelback Inn\, 
+ 5402 East Lincoln Drive\, Scottsdale AZ 85253
+DESCRIPTION:Celebrate with Christa! Dinner begins at 5:45 PM Arizona time
+  on December 16. Ceremony details: https://grad.tassel.com/announcement/
+ f5975d0cb
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
